@@ -18,6 +18,12 @@ TaskSnap 0.9.1 is available on Android through [Café Bazaar](https://cafebazaar
 
 The screenshots use sample tasks and ideas.
 
+## Upcoming 0.10.0 preview
+
+<img src="screenshots/tasksnap-0100-demo.gif" width="300" alt="TaskSnap 0.10.0 preview showing tasks, ideas, progress and quick capture with sample data">
+
+Recorded on Android with sample data. This update is undergoing release validation.
+
 ## Product case study
 
 **Design.** I separated today’s work from upcoming and unscheduled tasks so it is easy to see what needs attention now. Tasks can be open, partial, or completed. A partial task contributes half a point to progress. The Persian and English interfaces support right-to-left and left-to-right layouts and Solar Hijri and Gregorian calendars.
