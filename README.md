@@ -8,7 +8,7 @@ I’m **Mohammad Ghorbani**, the developer behind TaskSnap. I built it around a 
 
 ## Status
 
-TaskSnap 0.9.1 has been submitted to Myket and Café Bazaar for review. Store links will be added when available. Application source is maintained in a separate private repository.
+TaskSnap 0.9.1 is available on Android through [Café Bazaar](https://cafebazaar.ir/app/dev.tasksnap.tasksnap) and [Myket](https://myket.ir/app/dev.tasksnap.tasksnap). Application source is maintained in a separate private repository.
 
 <p>
   <img src="screenshots/01-today.png" width="220" alt="TaskSnap Today view with progress and three task states">
